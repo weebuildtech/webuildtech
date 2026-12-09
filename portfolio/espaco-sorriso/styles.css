@@ -177,6 +177,7 @@ section{position:relative;}
 /* decorative arcs */
 .deco{position:absolute;pointer-events:none;z-index:0;}
 .deco svg{display:block;}
+#tratamentos,#sobre{overflow-x:clip;}
 .wrap, .values .wrap{position:relative;z-index:1;}
 
 /* treatments grid */
